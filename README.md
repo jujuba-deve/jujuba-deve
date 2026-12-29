@@ -1,35 +1,31 @@
 ### 👋 Olá, eu sou o Adão.
 
-Estudante de Engenharia de Software, em busca do meu primeiro estágio em desenvolvimento. Curioso por tecnologia, apaixonado por motos  e aprendendo a construir coisas do zero — do HTML puro até projetos completos com deploy.
+Estudante de Engenharia de Software na Estácio (5/9), construindo minha base em **Quality Assurance (QA)** e testes de software. Procuro uma oportunidade de estágio em QA, na qual possa aprender com uma equipe experiente e contribuir para a qualidade do produto.
 
-Sempre aprendendo, sempre evoluindo. 🚀
+Nos meus estudos de QA, concentro-me nos fundamentos que sustentam o trabalho de um analista de qualidade: pensamento crítico, elaboração de casos de teste (*test cases*), registro claro de defeitos (*bug reports*), testes funcionais e exploratórios e comunicação técnica precisa.
 
----
+Em paralelo, estou aprendendo **JavaScript** desde os fundamentos, como base para compreender melhor o comportamento das aplicações e, futuramente, aprender automação de testes.
 
-### 🛠️ Tecnologias que uso.
-
-![HTML](https://skillicons.dev/icons?i=html,css,js,git,github,vscode,nodejs)
+Curitiba/PR · Estágio presencial, híbrido ou remoto
 
 ---
 
-### 🚧 Aprendendo agora.
+### 🛠️ Tecnologias e ferramentas em estudo
 
-![Learning](https://skillicons.dev/icons?i=react,sql)
+![HTML](https://skillicons.dev/icons?i=html,css,js,git,github,vscode)
 
 ---
 
 ### 📌 Projetos em destaque
 
-- 🌐 **[Portfólio pessoal](https://meuportfolio454netify.netlify.app)** — site com estética hacker/terminal, animação Matrix rain, deploy na Netlify
-- 🏍️ **[S1000RR Fan Site](https://github.com/jujuba-deve/sites1000rr)** — site dedicado à minha moto, BMW S1000RR
-- 🐍 **Snake Game** — jogo da cobrinha feito em JavaScript puro
+- 🌐 **[Portfólio pessoal](https://meuportfolio454netify.netlify.app)** — site com estética hacker/terminal e animação Matrix rain
+- 🏍️ **[S1000RR Fan Site](https://github.com/jujuba-deve/sites1000rr)** — site dedicado à BMW S1000RR
+- 🐍 **[Snake Game](https://github.com/jujuba-deve/snack)** — jogo da cobrinha feito em JavaScript puro
 
 ---
 
-### 📊 Estatísticas do GitHub.
+### 📊 Estatísticas do GitHub
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=jujuba-deve&show_icons=true&theme=tokyonight)
 
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=jujuba-deve&theme=tokyonight)
-
----
