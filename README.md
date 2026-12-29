@@ -18,9 +18,10 @@ Curitiba/PR · Estágio presencial, híbrido ou remoto
 
 ### 📌 Projetos em destaque
 
+- 🧪 **[QA Estudos](https://github.com/jujuba-deve/qa-estudos)** — casos de teste, *bug reports* e fundamentos de testes de software
 - 🌐 **[Portfólio pessoal](https://meuportfolio454netify.netlify.app)** — site com estética hacker/terminal e animação Matrix rain
 - 🏍️ **[S1000RR Fan Site](https://github.com/jujuba-deve/sites1000rr)** — site dedicado à BMW S1000RR
-- 🐍 **[Snake Game](https://github.com/jujuba-deve/snack)** — jogo da cobrinha feito em JavaScript puro
+- 🐍 **[Snake Game](https://github.com/jujuba-deve/snake-game)** — jogo da cobrinha feito em JavaScript puro
 
 ---
 
